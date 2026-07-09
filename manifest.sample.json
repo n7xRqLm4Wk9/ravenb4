@@ -1,0 +1,18 @@
+{
+  "version": "1.0.0",
+  "generatedAt": "2026-07-09T00:00:00Z",
+  "modules": [
+    {
+      "name": "ExampleModule",
+      "enabled": true,
+      "url": "https://cdn.example.com/ravenb4/modules/example.luraph.lua",
+      "sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    {
+      "name": "InlineExample",
+      "enabled": false,
+      "source": "return function(context) print('Loaded by ravenb4', context) end",
+      "sha256": "replace-with-sha256-of-source"
+    }
+  ]
+}
